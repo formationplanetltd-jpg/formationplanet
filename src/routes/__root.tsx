@@ -113,7 +113,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           description: "Global business formation, compliance and banking — UK Ltd and USA LLC.",
           email: "formationplanetltd@gmail.com",
           sameAs: [
-            "https://wa.me/923104905860",
+            "https://wa.me/923142360617",
           ],
           areaServed: ["GB", "US", "Worldwide"],
         }),

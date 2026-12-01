@@ -22,8 +22,8 @@ Do not simplify anything. Replicate the full structure and UX exactly, then upgr
 - **Logo:** I will upload the Formation Planet Ltd logo — use it everywhere the Nova logo appears (header, footer, favicon). Do not generate or describe a logo — use the uploaded file only.
 - **Old tagline:** "Building Solutions, Creating Value" → **New tagline:** "Your Global Gateway to Business Formation & Compliance"
 - **Old email:** novaformationltd@gmail.com → **New email:** formationplanetltd@gmail.com
-- **Old phone:** 0323 4362864 → **New phone:** 03104905860
-- **Old WhatsApp:** wa.me/923234362864 → **New WhatsApp:** wa.me/923104905860
+- **Old phone:** 0323 4362864 → **New phone:** 03142360617
+- **Old WhatsApp:** wa.me/923234362864 → **New WhatsApp:** wa.me/923142360617
 - **Old website:** (none) → **New website:** www.formationplanet.com
 - **Old Facebook:** facebook.com/novaformationltd → **New Facebook:** https://www.facebook.com/share/189tMtkWhv/
 - **New Instagram:** https://www.instagram.com/formationplanet.ltd
@@ -136,8 +136,8 @@ Clone accordion FAQ layout, update all company name references to Formation Plan
 #### 10. CONTACT PAGE (`/contact`)
 Clone layout with Formation Planet contact details:
 - Email: formationplanetltd@gmail.com
-- WhatsApp: wa.me/923104905860
-- Phone: 03104905860
+- WhatsApp: wa.me/923142360617
+- Phone: 03142360617
 - Website: www.formationplanet.com
 - Facebook, Instagram, Pinterest links as provided
 
