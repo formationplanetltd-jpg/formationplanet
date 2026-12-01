@@ -1,7 +1,8 @@
 import { Link } from "@tanstack/react-router";
 import { wa } from "@/lib/brand";
 import { Reveal } from "./Reveal";
-import { ArrowRight, MessageCircle } from "lucide-react";
+import { ArrowRight } from "lucide-react";
+import { WhatsAppIcon } from "./WhatsAppFab";
 
 export function CTABanner({
   title = "Ready to launch your business?",
@@ -35,7 +36,7 @@ export function CTABanner({
               )}
               <a href={wa("I'd like to book a free consultation.")} target="_blank" rel="noreferrer"
                 className="inline-flex items-center gap-2 rounded-xl glass px-6 py-3 text-sm font-semibold hover:border-primary/60 transition">
-                <MessageCircle className="h-4 w-4 text-primary" /> Free Consultation
+                <WhatsAppIcon className="h-4 w-4 text-[#25D366]" /> Free Consultation
               </a>
             </div>
           </div>

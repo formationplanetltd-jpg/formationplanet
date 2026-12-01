@@ -1,6 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { Mail, Phone, Globe, Facebook, Instagram } from "lucide-react";
 import { Logo } from "./Logo";
+import { WhatsAppIcon } from "./WhatsAppFab";
 import { BRAND, wa } from "@/lib/brand";
 
 export function Footer() {
@@ -50,7 +51,7 @@ export function Footer() {
             <li className="flex items-center gap-2"><Phone className="h-4 w-4 text-primary" /> <a href={`tel:${BRAND.phone}`} className="hover:text-primary">{BRAND.phone}</a></li>
             <li className="flex items-center gap-2"><Globe className="h-4 w-4 text-primary" /> {BRAND.website}</li>
           </ul>
-          <a href={wa("I'd like to get started.")} target="_blank" rel="noreferrer" className="mt-4 inline-flex items-center justify-center rounded-lg bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground hover:glow-orange-sm transition">Chat on WhatsApp</a>
+          <a href={wa("I'd like to get started.")} target="_blank" rel="noreferrer" className="mt-4 inline-flex items-center justify-center gap-2 rounded-lg bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground hover:glow-orange-sm transition"><WhatsAppIcon className="h-4 w-4" /> Chat on WhatsApp</a>
         </div>
       </div>
       <div className="border-t border-border py-5 text-center text-xs text-muted-foreground">

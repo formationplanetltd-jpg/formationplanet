@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { Mail, Phone, Globe, MessageCircle, Facebook, Instagram } from "lucide-react";
+import { Mail, Phone, Globe, Facebook, Instagram } from "lucide-react";
+import { WhatsAppIcon } from "@/components/site/WhatsAppFab";
 import { SiteShell } from "@/components/site/SiteShell";
 import { PageHero } from "@/components/site/PageHero";
 import { Section } from "@/components/site/Section";
@@ -35,7 +36,7 @@ function Page() {
               <div className="grid gap-4">
                 <a href={wa("I'd like to get in touch.")} target="_blank" rel="noreferrer"
                   className="flex items-center gap-4 glass rounded-xl p-4 hover:border-primary/60 transition">
-                  <span className="inline-flex h-11 w-11 items-center justify-center rounded-lg bg-primary/15 text-primary"><MessageCircle className="h-5 w-5" /></span>
+                  <span className="inline-flex h-11 w-11 items-center justify-center rounded-lg bg-[#25D366]/15 text-[#25D366]"><WhatsAppIcon className="h-5 w-5" /></span>
                   <div>
                     <div className="text-xs text-muted-foreground">WhatsApp</div>
                     <div className="font-medium">wa.me/{BRAND.whatsappNumber}</div>
