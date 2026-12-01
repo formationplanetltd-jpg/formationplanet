@@ -9,11 +9,11 @@ export const Route = createFileRoute("/address-change")({
       { name: "description", content: "Update your registered office or director's service address with Companies House." },
       { property: "og:title", content: "Registered Office / Director Address Change — Formation Planet Ltd" },
       { property: "og:description", content: "Update your registered office or director's service address with Companies House." },
-      { property: "og:url", content: "https://formation-planet-forge.lovable.app/address-change" },
+      { property: "og:url", content: "https://formationplanet.co.uk/address-change" },
       { property: "og:type", content: "website" },
     ],
     links: [
-      { rel: "canonical", href: "https://formation-planet-forge.lovable.app/address-change" },
+      { rel: "canonical", href: "https://formationplanet.co.uk/address-change" },
     ],
   }),
   component: () => (

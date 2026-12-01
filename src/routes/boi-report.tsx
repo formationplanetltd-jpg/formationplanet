@@ -9,11 +9,11 @@ export const Route = createFileRoute("/boi-report")({
       { name: "description", content: "Beneficial Ownership Information report filed with FinCEN for your US LLC." },
       { property: "og:title", content: "BOI Report Filing (FinCEN) — Formation Planet Ltd" },
       { property: "og:description", content: "Beneficial Ownership Information report filed with FinCEN for your US LLC." },
-      { property: "og:url", content: "https://formation-planet-forge.lovable.app/boi-report" },
+      { property: "og:url", content: "https://formationplanet.co.uk/boi-report" },
       { property: "og:type", content: "website" },
     ],
     links: [
-      { rel: "canonical", href: "https://formation-planet-forge.lovable.app/boi-report" },
+      { rel: "canonical", href: "https://formationplanet.co.uk/boi-report" },
     ],
   }),
   component: () => (

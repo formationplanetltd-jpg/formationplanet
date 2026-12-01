@@ -9,11 +9,11 @@ export const Route = createFileRoute("/auth-code")({
       { name: "description", content: "Request or reset your Companies House authentication code quickly." },
       { property: "og:title", content: "Companies House Authentication Code — Formation Planet Ltd" },
       { property: "og:description", content: "Request or reset your Companies House authentication code quickly." },
-      { property: "og:url", content: "https://formation-planet-forge.lovable.app/auth-code" },
+      { property: "og:url", content: "https://formationplanet.co.uk/auth-code" },
       { property: "og:type", content: "website" },
     ],
     links: [
-      { rel: "canonical", href: "https://formation-planet-forge.lovable.app/auth-code" },
+      { rel: "canonical", href: "https://formationplanet.co.uk/auth-code" },
     ],
   }),
   component: () => (

@@ -9,11 +9,11 @@ export const Route = createFileRoute("/ltd-id-verification")({
       { name: "description", content: "Mandatory Companies House identity verification for directors, PSCs, secretaries and shareholders." },
       { property: "og:title", content: "LTD ID Verification — Formation Planet Ltd" },
       { property: "og:description", content: "Mandatory Companies House identity verification for directors, PSCs, secretaries and shareholders." },
-      { property: "og:url", content: "https://formation-planet-forge.lovable.app/ltd-id-verification" },
+      { property: "og:url", content: "https://formationplanet.co.uk/ltd-id-verification" },
       { property: "og:type", content: "website" },
     ],
     links: [
-      { rel: "canonical", href: "https://formation-planet-forge.lovable.app/ltd-id-verification" },
+      { rel: "canonical", href: "https://formationplanet.co.uk/ltd-id-verification" },
     ],
   }),
   component: () => (

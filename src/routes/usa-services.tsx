@@ -16,11 +16,11 @@ export const Route = createFileRoute("/usa-services")({
       { name: "description", content: "US LLC formation, EIN, ITIN, BOI and US tax filing for non-resident founders." },
       { property: "og:title", content: "USA Services — Formation Planet Ltd" },
       { property: "og:description", content: "US LLC formation, EIN, ITIN, BOI and US tax filing for non-resident founders." },
-      { property: "og:url", content: "https://formation-planet-forge.lovable.app/usa-services" },
+      { property: "og:url", content: "https://formationplanet.co.uk/usa-services" },
       { property: "og:type", content: "website" },
     ],
     links: [
-      { rel: "canonical", href: "https://formation-planet-forge.lovable.app/usa-services" },
+      { rel: "canonical", href: "https://formationplanet.co.uk/usa-services" },
     ],
   }),
   component: Page,

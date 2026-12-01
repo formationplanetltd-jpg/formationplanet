@@ -9,11 +9,11 @@ export const Route = createFileRoute("/uk-vat-registration")({
       { name: "description", content: "Register for VAT with HMRC and stay compliant with quarterly Making Tax Digital filing." },
       { property: "og:title", content: "UK VAT Registration & Submission — Formation Planet Ltd" },
       { property: "og:description", content: "Register for VAT with HMRC and stay compliant with quarterly Making Tax Digital filing." },
-      { property: "og:url", content: "https://formation-planet-forge.lovable.app/uk-vat-registration" },
+      { property: "og:url", content: "https://formationplanet.co.uk/uk-vat-registration" },
       { property: "og:type", content: "website" },
     ],
     links: [
-      { rel: "canonical", href: "https://formation-planet-forge.lovable.app/uk-vat-registration" },
+      { rel: "canonical", href: "https://formationplanet.co.uk/uk-vat-registration" },
     ],
   }),
   component: () => (

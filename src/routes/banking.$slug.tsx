@@ -38,7 +38,7 @@ export const Route = createFileRoute("/banking/$slug")({
     return { provider: p };
   },
   head: ({ params, loaderData }) => {
-    const url = `https://formation-planet-forge.lovable.app/banking/${params.slug}`;
+    const url = `https://formationplanet.co.uk/banking/${params.slug}`;
     const name = loaderData?.provider.name ?? "Banking";
     const title = `${name} Account Opening | Formation Planet`;
     const desc = (loaderData?.provider.description ?? "Open business and personal accounts with leading global banking providers.").slice(0, 158);

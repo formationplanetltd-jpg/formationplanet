@@ -9,11 +9,11 @@ export const Route = createFileRoute("/director-change")({
       { name: "description", content: "Appoint a new director or remove an existing one from your UK Ltd — filed with Companies House." },
       { property: "og:title", content: "Appoint or Remove Director — Formation Planet Ltd" },
       { property: "og:description", content: "Appoint a new director or remove an existing one from your UK Ltd — filed with Companies House." },
-      { property: "og:url", content: "https://formation-planet-forge.lovable.app/director-change" },
+      { property: "og:url", content: "https://formationplanet.co.uk/director-change" },
       { property: "og:type", content: "website" },
     ],
     links: [
-      { rel: "canonical", href: "https://formation-planet-forge.lovable.app/director-change" },
+      { rel: "canonical", href: "https://formationplanet.co.uk/director-change" },
     ],
   }),
   component: () => (

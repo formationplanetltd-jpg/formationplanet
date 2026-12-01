@@ -9,11 +9,11 @@ export const Route = createFileRoute("/uk-ltd-formation")({
       { name: "description", content: "Register your UK Limited company in days with UTR, ID verification and registered office included." },
       { property: "og:title", content: "UK LTD Company Formation — Formation Planet Ltd" },
       { property: "og:description", content: "Register your UK Limited company in days with UTR, ID verification and registered office included." },
-      { property: "og:url", content: "https://formation-planet-forge.lovable.app/uk-ltd-formation" },
+      { property: "og:url", content: "https://formationplanet.co.uk/uk-ltd-formation" },
       { property: "og:type", content: "website" },
     ],
     links: [
-      { rel: "canonical", href: "https://formation-planet-forge.lovable.app/uk-ltd-formation" },
+      { rel: "canonical", href: "https://formationplanet.co.uk/uk-ltd-formation" },
     ],
     scripts: [{
       type: "application/ld+json",

@@ -15,11 +15,11 @@ export const Route = createFileRoute("/faq")({
       { name: "description", content: "Frequently asked questions about Formation Planet's UK & USA formation and compliance services." },
       { property: "og:title", content: "FAQ — Formation Planet Ltd" },
       { property: "og:description", content: "Frequently asked questions about Formation Planet's UK & USA formation and compliance services." },
-      { property: "og:url", content: "https://formation-planet-forge.lovable.app/faq" },
+      { property: "og:url", content: "https://formationplanet.co.uk/faq" },
       { property: "og:type", content: "website" },
     ],
     links: [
-      { rel: "canonical", href: "https://formation-planet-forge.lovable.app/faq" },
+      { rel: "canonical", href: "https://formationplanet.co.uk/faq" },
     ],
     scripts: [{
       type: "application/ld+json",

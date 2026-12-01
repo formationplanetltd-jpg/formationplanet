@@ -9,11 +9,11 @@ export const Route = createFileRoute("/web-standard")({
       { name: "description", content: "10-page React-based business website with animations, blog, advanced SEO and CMS — only £60." },
       { property: "og:title", content: "Standard Website (React) — £60 — Formation Planet Ltd" },
       { property: "og:description", content: "10-page React-based business website with animations, blog, advanced SEO and CMS — only £60." },
-      { property: "og:url", content: "https://formation-planet-forge.lovable.app/web-standard" },
+      { property: "og:url", content: "https://formationplanet.co.uk/web-standard" },
       { property: "og:type", content: "website" },
     ],
     links: [
-      { rel: "canonical", href: "https://formation-planet-forge.lovable.app/web-standard" },
+      { rel: "canonical", href: "https://formationplanet.co.uk/web-standard" },
     ],
   }),
   component: () => (

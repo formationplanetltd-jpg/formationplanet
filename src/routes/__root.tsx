@@ -108,8 +108,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           "@context": "https://schema.org",
           "@type": "Organization",
           name: "Formation Planet Ltd",
-          url: "https://formation-planet-forge.lovable.app",
-          logo: "https://formation-planet-forge.lovable.app/favicon.ico",
+          url: "https://formationplanet.co.uk",
+          logo: "https://formationplanet.co.uk/favicon.ico",
           description: "Global business formation, compliance and banking — UK Ltd and USA LLC.",
           email: "formationplanetltd@gmail.com",
           sameAs: [

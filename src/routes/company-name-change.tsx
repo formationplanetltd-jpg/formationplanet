@@ -9,11 +9,11 @@ export const Route = createFileRoute("/company-name-change")({
       { name: "description", content: "Change your UK Ltd company name with Companies House — handled end-to-end." },
       { property: "og:title", content: "Company Name Change — Formation Planet Ltd" },
       { property: "og:description", content: "Change your UK Ltd company name with Companies House — handled end-to-end." },
-      { property: "og:url", content: "https://formation-planet-forge.lovable.app/company-name-change" },
+      { property: "og:url", content: "https://formationplanet.co.uk/company-name-change" },
       { property: "og:type", content: "website" },
     ],
     links: [
-      { rel: "canonical", href: "https://formation-planet-forge.lovable.app/company-name-change" },
+      { rel: "canonical", href: "https://formationplanet.co.uk/company-name-change" },
     ],
   }),
   component: () => (

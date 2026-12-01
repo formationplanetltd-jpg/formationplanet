@@ -1,9 +1,10 @@
 import { createFileRoute } from "@tanstack/react-router";
 import type {} from "@tanstack/react-start";
+import { providers } from "./banking.$slug";
 
-const BASE_URL = "https://formation-planet-forge.lovable.app";
+const BASE_URL = "https://formationplanet.co.uk";
 
-const paths = [
+const staticPaths = [
   "/",
   "/about", "/contact", "/faq", "/pricing",
   "/uk-services", "/uk-compliance", "/usa-services", "/banks-payment-solutions", "/web-development",
@@ -13,6 +14,8 @@ const paths = [
   "/company-name-change", "/director-change", "/psc-secretary-update", "/ein", "/itin",
   "/web-basic", "/web-standard", "/web-premium", "/web-ecommerce",
 ];
+
+const paths = [...staticPaths, ...providers.map((p) => `/banking/${p.slug}`)];
 
 export const Route = createFileRoute("/sitemap.xml")({
   server: {

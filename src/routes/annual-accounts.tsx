@@ -9,11 +9,11 @@ export const Route = createFileRoute("/annual-accounts")({
       { name: "description", content: "Year-end statutory accounts prepared and filed with Companies House and HMRC." },
       { property: "og:title", content: "Annual Accounts Filing — Formation Planet Ltd" },
       { property: "og:description", content: "Year-end statutory accounts prepared and filed with Companies House and HMRC." },
-      { property: "og:url", content: "https://formation-planet-forge.lovable.app/annual-accounts" },
+      { property: "og:url", content: "https://formationplanet.co.uk/annual-accounts" },
       { property: "og:type", content: "website" },
     ],
     links: [
-      { rel: "canonical", href: "https://formation-planet-forge.lovable.app/annual-accounts" },
+      { rel: "canonical", href: "https://formationplanet.co.uk/annual-accounts" },
     ],
   }),
   component: () => (

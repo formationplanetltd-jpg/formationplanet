@@ -24,10 +24,10 @@ export const Route = createFileRoute("/")({
       { name: "keywords", content: "UK Ltd formation, USA LLC formation, Wyoming LLC, Delaware LLC, EIN non-resident, ITIN, VAT, UTR, registered office London, Stripe, Wise, Mercury, Amazon FBA LLC, dropshipping LLC" },
       { property: "og:title", content: "UK Ltd & USA LLC Formation in 24 Hours | Formation Planet" },
       { property: "og:description", content: "Form a UK Ltd or USA LLC in 24 hours. EIN, ITIN, VAT, UTR, banking and annual compliance." },
-      { property: "og:url", content: "https://formation-planet-forge.lovable.app/" },
+      { property: "og:url", content: "https://formationplanet.co.uk/" },
     ],
     links: [
-      { rel: "canonical", href: "https://formation-planet-forge.lovable.app/" },
+      { rel: "canonical", href: "https://formationplanet.co.uk/" },
     ],
   }),
   component: Home,

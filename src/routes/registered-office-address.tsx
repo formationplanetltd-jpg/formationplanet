@@ -9,11 +9,11 @@ export const Route = createFileRoute("/registered-office-address")({
       { name: "description", content: "Prestigious UK registered and business service addresses with mail handling and scanning." },
       { property: "og:title", content: "Registered Office Address — Formation Planet Ltd" },
       { property: "og:description", content: "Prestigious UK registered and business service addresses with mail handling and scanning." },
-      { property: "og:url", content: "https://formation-planet-forge.lovable.app/registered-office-address" },
+      { property: "og:url", content: "https://formationplanet.co.uk/registered-office-address" },
       { property: "og:type", content: "website" },
     ],
     links: [
-      { rel: "canonical", href: "https://formation-planet-forge.lovable.app/registered-office-address" },
+      { rel: "canonical", href: "https://formationplanet.co.uk/registered-office-address" },
     ],
   }),
   component: () => (

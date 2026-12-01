@@ -9,11 +9,11 @@ export const Route = createFileRoute("/psc-secretary-update")({
       { name: "description", content: "Update Person with Significant Control or Company Secretary details with Companies House." },
       { property: "og:title", content: "PSC / Secretary Update — Formation Planet Ltd" },
       { property: "og:description", content: "Update Person with Significant Control or Company Secretary details with Companies House." },
-      { property: "og:url", content: "https://formation-planet-forge.lovable.app/psc-secretary-update" },
+      { property: "og:url", content: "https://formationplanet.co.uk/psc-secretary-update" },
       { property: "og:type", content: "website" },
     ],
     links: [
-      { rel: "canonical", href: "https://formation-planet-forge.lovable.app/psc-secretary-update" },
+      { rel: "canonical", href: "https://formationplanet.co.uk/psc-secretary-update" },
     ],
   }),
   component: () => (

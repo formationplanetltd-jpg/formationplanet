@@ -9,11 +9,11 @@ export const Route = createFileRoute("/company-annual-filing")({
       { name: "description", content: "Professional confirmation statement filing handled end-to-end for UK Ltd companies." },
       { property: "og:title", content: "Confirmation Statement Filing — Formation Planet Ltd" },
       { property: "og:description", content: "Professional confirmation statement filing handled end-to-end for UK Ltd companies." },
-      { property: "og:url", content: "https://formation-planet-forge.lovable.app/company-annual-filing" },
+      { property: "og:url", content: "https://formationplanet.co.uk/company-annual-filing" },
       { property: "og:type", content: "website" },
     ],
     links: [
-      { rel: "canonical", href: "https://formation-planet-forge.lovable.app/company-annual-filing" },
+      { rel: "canonical", href: "https://formationplanet.co.uk/company-annual-filing" },
     ],
   }),
   component: () => (

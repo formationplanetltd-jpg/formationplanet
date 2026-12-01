@@ -9,11 +9,11 @@ export const Route = createFileRoute("/utr-number")({
       { name: "description", content: "Professional UTR number registration with HMRC — fast, transparent and fully compliant." },
       { property: "og:title", content: "Get UTR Number (HMRC) — Formation Planet Ltd" },
       { property: "og:description", content: "Professional UTR number registration with HMRC — fast, transparent and fully compliant." },
-      { property: "og:url", content: "https://formation-planet-forge.lovable.app/utr-number" },
+      { property: "og:url", content: "https://formationplanet.co.uk/utr-number" },
       { property: "og:type", content: "website" },
     ],
     links: [
-      { rel: "canonical", href: "https://formation-planet-forge.lovable.app/utr-number" },
+      { rel: "canonical", href: "https://formationplanet.co.uk/utr-number" },
     ],
   }),
   component: () => (

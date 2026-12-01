@@ -13,11 +13,11 @@ export const Route = createFileRoute("/contact")({
       { name: "description", content: "Get in touch with the Formation Planet team via WhatsApp, email, or phone." },
       { property: "og:title", content: "Contact — Formation Planet Ltd" },
       { property: "og:description", content: "Get in touch with the Formation Planet team via WhatsApp, email, or phone." },
-      { property: "og:url", content: "https://formation-planet-forge.lovable.app/contact" },
+      { property: "og:url", content: "https://formationplanet.co.uk/contact" },
       { property: "og:type", content: "website" },
     ],
     links: [
-      { rel: "canonical", href: "https://formation-planet-forge.lovable.app/contact" },
+      { rel: "canonical", href: "https://formationplanet.co.uk/contact" },
     ],
   }),
   component: Page,

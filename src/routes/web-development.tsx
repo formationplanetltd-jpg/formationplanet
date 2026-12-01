@@ -14,11 +14,11 @@ export const Route = createFileRoute("/web-development")({
       { name: "description", content: "React-based websites and ecommerce stores from £30. Basic, Standard, Premium and Ecommerce packages — all built on modern React." },
       { property: "og:title", content: "Web Development — React Websites & Ecommerce — Formation Planet Ltd" },
       { property: "og:description", content: "React-based websites and ecommerce stores from £30. Basic, Standard, Premium and Ecommerce packages — all built on modern React." },
-      { property: "og:url", content: "https://formation-planet-forge.lovable.app/web-development" },
+      { property: "og:url", content: "https://formationplanet.co.uk/web-development" },
       { property: "og:type", content: "website" },
     ],
     links: [
-      { rel: "canonical", href: "https://formation-planet-forge.lovable.app/web-development" },
+      { rel: "canonical", href: "https://formationplanet.co.uk/web-development" },
     ],
   }),
   component: Page,

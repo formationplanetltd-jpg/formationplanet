@@ -13,11 +13,11 @@ export const Route = createFileRoute("/about")({
       { name: "description", content: "Formation Planet Ltd is a UK-based company formation and compliance specialist serving global founders." },
       { property: "og:title", content: "About — Formation Planet Ltd" },
       { property: "og:description", content: "Formation Planet Ltd is a UK-based company formation and compliance specialist serving global founders." },
-      { property: "og:url", content: "https://formation-planet-forge.lovable.app/about" },
+      { property: "og:url", content: "https://formationplanet.co.uk/about" },
       { property: "og:type", content: "website" },
     ],
     links: [
-      { rel: "canonical", href: "https://formation-planet-forge.lovable.app/about" },
+      { rel: "canonical", href: "https://formationplanet.co.uk/about" },
     ],
   }),
   component: Page,

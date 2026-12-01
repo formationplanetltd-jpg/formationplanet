@@ -19,11 +19,11 @@ export const Route = createFileRoute("/pricing")({
       { name: "description", content: "Transparent pricing for UK & USA company formation, compliance, banking and tax services. State-by-state USA LLC pricing." },
       { property: "og:title", content: "Pricing — Formation Planet Ltd" },
       { property: "og:description", content: "Transparent pricing for UK & USA company formation, compliance, banking and tax services. State-by-state USA LLC pricing." },
-      { property: "og:url", content: "https://formation-planet-forge.lovable.app/pricing" },
+      { property: "og:url", content: "https://formationplanet.co.uk/pricing" },
       { property: "og:type", content: "website" },
     ],
     links: [
-      { rel: "canonical", href: "https://formation-planet-forge.lovable.app/pricing" },
+      { rel: "canonical", href: "https://formationplanet.co.uk/pricing" },
     ],
   }),
   component: Page,

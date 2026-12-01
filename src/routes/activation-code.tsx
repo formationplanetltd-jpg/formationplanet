@@ -9,11 +9,11 @@ export const Route = createFileRoute("/activation-code")({
       { name: "description", content: "Activate your HMRC online services with a fresh activation code — fast and reliable." },
       { property: "og:title", content: "Activation Code Service — Formation Planet Ltd" },
       { property: "og:description", content: "Activate your HMRC online services with a fresh activation code — fast and reliable." },
-      { property: "og:url", content: "https://formation-planet-forge.lovable.app/activation-code" },
+      { property: "og:url", content: "https://formationplanet.co.uk/activation-code" },
       { property: "og:type", content: "website" },
     ],
     links: [
-      { rel: "canonical", href: "https://formation-planet-forge.lovable.app/activation-code" },
+      { rel: "canonical", href: "https://formationplanet.co.uk/activation-code" },
     ],
   }),
   component: () => (

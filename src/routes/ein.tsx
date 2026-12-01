@@ -9,11 +9,11 @@ export const Route = createFileRoute("/ein")({
       { name: "description", content: "Get your EIN from the IRS — required for US banking, payroll and tax filing." },
       { property: "og:title", content: "EIN (Employer ID Number) — Formation Planet Ltd" },
       { property: "og:description", content: "Get your EIN from the IRS — required for US banking, payroll and tax filing." },
-      { property: "og:url", content: "https://formation-planet-forge.lovable.app/ein" },
+      { property: "og:url", content: "https://formationplanet.co.uk/ein" },
       { property: "og:type", content: "website" },
     ],
     links: [
-      { rel: "canonical", href: "https://formation-planet-forge.lovable.app/ein" },
+      { rel: "canonical", href: "https://formationplanet.co.uk/ein" },
     ],
   }),
   component: () => (

@@ -9,11 +9,11 @@ export const Route = createFileRoute("/annual-tax-filing")({
       { name: "description", content: "Form 5472 and 1120 annual tax filing for non-resident US LLC owners." },
       { property: "og:title", content: "US Annual Tax Filing (5472 & 1120) — Formation Planet Ltd" },
       { property: "og:description", content: "Form 5472 and 1120 annual tax filing for non-resident US LLC owners." },
-      { property: "og:url", content: "https://formation-planet-forge.lovable.app/annual-tax-filing" },
+      { property: "og:url", content: "https://formationplanet.co.uk/annual-tax-filing" },
       { property: "og:type", content: "website" },
     ],
     links: [
-      { rel: "canonical", href: "https://formation-planet-forge.lovable.app/annual-tax-filing" },
+      { rel: "canonical", href: "https://formationplanet.co.uk/annual-tax-filing" },
     ],
   }),
   component: () => (

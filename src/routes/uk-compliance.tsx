@@ -15,11 +15,11 @@ export const Route = createFileRoute("/uk-compliance")({
       { name: "description", content: "Annual filings, identity verification, director changes and full UK compliance handled end-to-end." },
       { property: "og:title", content: "UK Compliance — Formation Planet Ltd" },
       { property: "og:description", content: "Annual filings, identity verification, director changes and full UK compliance handled end-to-end." },
-      { property: "og:url", content: "https://formation-planet-forge.lovable.app/uk-compliance" },
+      { property: "og:url", content: "https://formationplanet.co.uk/uk-compliance" },
       { property: "og:type", content: "website" },
     ],
     links: [
-      { rel: "canonical", href: "https://formation-planet-forge.lovable.app/uk-compliance" },
+      { rel: "canonical", href: "https://formationplanet.co.uk/uk-compliance" },
     ],
   }),
   component: Page,

@@ -9,11 +9,11 @@ export const Route = createFileRoute("/ad01-postal-filing")({
       { name: "description", content: "Sensitive AD01 postal filings handled securely when online filing is restricted." },
       { property: "og:title", content: "AD01 Postal Filing — Formation Planet Ltd" },
       { property: "og:description", content: "Sensitive AD01 postal filings handled securely when online filing is restricted." },
-      { property: "og:url", content: "https://formation-planet-forge.lovable.app/ad01-postal-filing" },
+      { property: "og:url", content: "https://formationplanet.co.uk/ad01-postal-filing" },
       { property: "og:type", content: "website" },
     ],
     links: [
-      { rel: "canonical", href: "https://formation-planet-forge.lovable.app/ad01-postal-filing" },
+      { rel: "canonical", href: "https://formationplanet.co.uk/ad01-postal-filing" },
     ],
   }),
   component: () => (

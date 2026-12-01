@@ -14,11 +14,11 @@ export const Route = createFileRoute("/banks-payment-solutions")({
       { name: "description", content: "Open business accounts with 15+ global banks and payment providers including Wise, Stripe, Payoneer and more." },
       { property: "og:title", content: "Banking & Payment Solutions — Formation Planet Ltd" },
       { property: "og:description", content: "Open business accounts with 15+ global banks and payment providers including Wise, Stripe, Payoneer and more." },
-      { property: "og:url", content: "https://formation-planet-forge.lovable.app/banks-payment-solutions" },
+      { property: "og:url", content: "https://formationplanet.co.uk/banks-payment-solutions" },
       { property: "og:type", content: "website" },
     ],
     links: [
-      { rel: "canonical", href: "https://formation-planet-forge.lovable.app/banks-payment-solutions" },
+      { rel: "canonical", href: "https://formationplanet.co.uk/banks-payment-solutions" },
     ],
   }),
   component: Page,

@@ -9,11 +9,11 @@ export const Route = createFileRoute("/itin")({
       { name: "description", content: "Individual Taxpayer Identification Number (ITIN) for non-US residents — handled by Certified Acceptance Agents." },
       { property: "og:title", content: "ITIN Application — Formation Planet Ltd" },
       { property: "og:description", content: "Individual Taxpayer Identification Number (ITIN) for non-US residents — handled by Certified Acceptance Agents." },
-      { property: "og:url", content: "https://formation-planet-forge.lovable.app/itin" },
+      { property: "og:url", content: "https://formationplanet.co.uk/itin" },
       { property: "og:type", content: "website" },
     ],
     links: [
-      { rel: "canonical", href: "https://formation-planet-forge.lovable.app/itin" },
+      { rel: "canonical", href: "https://formationplanet.co.uk/itin" },
     ],
   }),
   component: () => (
